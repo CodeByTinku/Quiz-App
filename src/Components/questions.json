@@ -1,0 +1,177 @@
+[
+  {
+    "question": "Which language runs in a web browser?",
+    "options": ["Java", "C", "Python", "Javascript"],
+    "answer": "Javascript"
+  },
+  {
+    "question": "What does HTML stand for?",
+    "options": ["Hypertext Markup Language", "Hyperloop Machine Language", "Hyper Tool Markup Log", "Hyperlink Mark Language"],
+    "answer": "Hypertext Markup Language"
+  },
+  {
+    "question": "Which company developed the React.js library?",
+    "options": ["Google", "Facebook", "Microsoft", "Amazon"],
+    "answer": "Facebook"
+  },
+  {
+    "question": "Which symbol is used for single-line comments in JavaScript?",
+    "options": ["//", "/*", "#", "<!--"],
+    "answer": "//"
+  },
+  {
+    "question": "What keyword is used to declare a variable in JavaScript?",
+    "options": ["letvar", "int", "float", "let"],
+    "answer": "let"
+  },
+  {
+    "question": "What does CSS stand for?",
+    "options": [
+      "Colorful Style Sheets",
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets"
+  },
+  {
+    "question": "Which tag is used to create a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<hyperlink>"
+    ],
+    "answer": "<a>"
+  },
+  {
+    "question": "What is the correct way to declare a JavaScript array?",
+    "options": [
+      "let colors = (1:'red', 2:'blue', 3:'green')",
+      "let colors = 'red', 'blue', 'green'",
+      "let colors = ['red', 'blue', 'green']",
+      "let colors = 1 = ('red'), 2 = ('blue'), 3 = ('green')"
+    ],
+    "answer": "let colors = ['red', 'blue', 'green']"
+  },
+  {
+    "question": "Which function is used to print something in the console in JavaScript?",
+    "options": [
+      "print()",
+      "console.log()",
+      "log.console()",
+      "output()"
+    ],
+    "answer": "console.log()"
+  },
+  {
+    "question": "Which HTML tag is used to define an unordered list?",
+    "options": [
+      "<ol>",
+      "<dl>",
+      "<list>",
+      "<ul>"
+    ],
+    "answer": "<ul>"
+  },
+  {
+    "question": "What is the purpose of 'useState' in React?",
+    "options": [
+      "To manage side effects",
+      "To manage local component state",
+      "To fetch data",
+      "To handle routing"
+    ],
+    "answer": "To manage local component state"
+  },
+  {
+    "question": "Which method is used to add an element to the end of an array in JavaScript?",
+    "options": [
+      "push()",
+      "pop()",
+      "shift()",
+      "unshift()"
+    ],
+    "answer": "push()"
+  },
+  {
+    "question": "What does JSX stand for?",
+    "options": [
+      "JavaScript XML",
+      "Java Syntax Extension",
+      "JSON Xchange Schema",
+      "JavaScript X-factor"
+    ],
+    "answer": "JavaScript XML"
+  },
+  {
+    "question": "Which CSS property is used to change the background color?",
+    "options": [
+      "color",
+      "bgcolor",
+      "background-color",
+      "background-image"
+    ],
+    "answer": "background-color"
+  },
+  {
+    "question": "Which operator is used for strict equality in JavaScript?",
+    "options": [
+      "==",
+      "===",
+      "=",
+      "!="
+    ],
+    "answer": "==="
+  },
+  {
+    "question": "What is the virtual DOM in React?",
+    "options": [
+      "A direct copy of the browser's DOM",
+      "A lightweight copy of the DOM for performance optimization",
+      "A database for storing HTML",
+      "A plugin for Chrome"
+    ],
+    "answer": "A lightweight copy of the DOM for performance optimization"
+  },
+  {
+    "question": "Which CSS framework are we using in this project?",
+    "options": [
+      "Bootstrap",
+      "Bulma",
+      "Tailwind CSS",
+      "Foundation"
+    ],
+    "answer": "Tailwind CSS"
+  },
+  {
+    "question": "What is the default port for a Vite development server?",
+    "options": [
+      "3000",
+      "8080",
+      "5173",
+      "4200"
+    ],
+    "answer": "5173"
+  },
+  {
+    "question": "Which hook is used for performing side effects in React?",
+    "options": [
+      "useState",
+      "useEffect",
+      "useContext",
+      "useReducer"
+    ],
+    "answer": "useEffect"
+  },
+  {
+    "question": "In CSS, selects elements with a specific class?",
+    "options": [
+      "#",
+      ".",
+      "*",
+      "@"
+    ],
+    "answer": "."
+  }
+]
